@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fretes Brasil — Encontre Cargas Agora</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #111;
+      line-height: 1.5;
+    }
+    .header {
+      background-color: #0a75c2;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .header h1 {
+      margin: 0 0 10px 0;
+      font-size: 2.5em;
+    }
+    .header p {
+      font-size: 1.2em;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 18px 30px;
+      background-color: #ff4b3e;
+      color: white;
+      text-decoration: none;
+      font-size: 1.25em;
+      border-radius: 5px;
+    }
+    .section {
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .section h2 {
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+    .section p {
+      margin-bottom: 20px;
+    }
+    .footer {
+      background-color: #333;
+      color: #ddd;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+    .footer a {
+      color: #ddd;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Fretes Brasil — Cargas em todo o país</h1>
+    <p>Encontre fretes rapidamente, negocie direto e garanta pagamento seguro.</p>
+    <a class="cta-button" href="https://wa.me/55SEUNUMERODDD" target="_blank">Clique e fale no WhatsApp</a>
+  </div>
+
+  <div class="section">
+    <h2>Por que escolher nossos fretes?</h2>
+    <p>✅ Mais de 1 milhão de oportunidades de frete todo mês.</p>
+    <p>✅ Negociação direta com transportadoras — sem intermediários.</p>
+    <p>✅ Pagamento seguro e confiável, sem risco de calote.</p>
+    <p>✅ Filtros por tipo de veículo, carga, rota e raio de entrega.</p>
+  </div>
+
+  <div class="section" style="background-color:#f9f9f9;">
+    <h2>Como funciona</h2>
+    <p>1. Clique no botão acima e fale com a gente via WhatsApp.</p>
+    <p>2. Envie seus dados e do veículo (CPF/CNH/placa).</p>
+    <p>3. Veja os fretes disponíveis para seu perfil.</p>
+    <p>4. Escolha a carga, negocie com a empresa e confirme o frete.</p>
+    <p>5. Receba o pagamento com segurança após a entrega.</p>
+  </div>
+
+  <div class="section">
+    <a class="cta-button" href="https://wa.me/55SEUNUMERODDD" target="_blank">Quero transporte — fale agora</a>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 Fretes Brasil. Todos os direitos reservados.  
+    <br />
+    <a href="#">Política de Privacidade</a> • <a href="#">Termos de Uso</a>
+  </div>
+</body>
+</html>
+Add index.html
